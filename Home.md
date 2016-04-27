@@ -2,6 +2,7 @@
 
 ### Tech:
 * Travis CI Continuous Integration Testing
+* Babel on the Backend, see [this](https://github.com/babel/example-node-server).
 
 ### Setup:
 
