@@ -4,6 +4,8 @@
 
 ### Setup:
 
+### Folder Structure:
+
 ### API Endpoints:
 
 ### Back-end Functions:
