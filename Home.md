@@ -5,7 +5,7 @@
 * [React](https://facebook.github.io/react/)
 * [Redux](http://redux.js.org/)
 * [D3.js](https://d3js.org/)
-* [Webpack](https://webpack.github.io/), see [this](https://github.com/naomiajacobs/reactBoilerplate)
+* [Webpack](https://webpack.github.io/), see [this](https://github.com/naomiajacobs/reactBoilerplate)  
 ##### APIs
 * Slack Webhooks
 * COMING SOON: Facebook Messenger API
