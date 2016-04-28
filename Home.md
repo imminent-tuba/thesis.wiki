@@ -1,6 +1,6 @@
 # Imminent Tuba's Thesis Project
 ### The Team:
-* Jin Bok - Product Owner
+* [Jin Bok](https://www.linkedin.com/in/jinbok) - Product Owner
 * [Mark Tyneway](https://www.linkedin.com/in/marktyneway) - Scrum Master
 * [Jovani Marinez Rico](www.linkedin.com/in/jovanirico) - Developer Specialist
 * [Josh Wentworth](https://www.linkedin.com/in/joshwentworth) - Developer Specialist
