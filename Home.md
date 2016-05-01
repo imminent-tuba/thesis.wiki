@@ -42,6 +42,8 @@ From the root directory
 $ npm install
 ```
 Next, the Python dependencies need to be installed
+* jsondb
+* 
 
 ### Folder Structure:
 
