@@ -1,4 +1,4 @@
-# Imminent Tuba's Thesis Project
+# Charlie Chatterbot
 ### The Team:
 * [Jin Bok](https://www.linkedin.com/in/jinbok) - Product Owner
 * [Mark Tyneway](https://www.linkedin.com/in/marktyneway) - Scrum Master
@@ -10,18 +10,3 @@
 * The chat bot holds conversations and saves the conversational data
 * Sentiment Analysis is performed on the conversational data via AlchemyAPI
 * Data visualization of sentiment analysis data
-
-### Setup:
-From the root directory
-```
-$ npm install
-```
-Next, the Python dependencies need to be installed
-* jsondb
-* 
-
-### Folder Structure:
-
-### API Endpoints:
-
-### Back-end Functions:
